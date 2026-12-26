@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "Si utiliza este software de investigación, cítelo indicando la versión."
-title: "Emphysema Navigator: software de cuantificación tomográfica lobar del enfisema y revisión experimental de cisuras"
+message: "Si utiliza este software de investigación, por favor cite esta versión."
+title: "Emphysema Navigator"
 type: software
 authors:
   - family-names: "Barreto Menéndez"
@@ -8,13 +8,18 @@ authors:
     affiliation: "Hospital Universitario de Santander, Bucaramanga, Colombia"
     orcid: "https://orcid.org/0009-0003-4945-5858"
 version: "0.4.1"
+date-released: "2026-12-26"
+doi: "10.5281/zenodo.25658820"
 repository-code: "https://github.com/jabarretom/SlicerEmphysemaNavigator"
+url: "https://doi.org/10.5281/zenodo.25658820"
 keywords:
   - enfisema pulmonar
   - EPOC
   - densitometría tomográfica
   - volumetría pulmonar
   - segmentación lobar
-  - cisuras pulmonares
+  - integridad cisural
   - reducción de volumen pulmonar
+  - inteligencia artificial
+  - neumología intervencionista
   - 3D Slicer
