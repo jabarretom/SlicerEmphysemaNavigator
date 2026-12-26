@@ -1,0 +1,18 @@
+scm local
+scmurl NA
+scmrevision 0.4.1
+depends NA
+recommends NA
+build_subdirectory .
+homepage NA
+contributors Jaime Barreto, neumólogo intervencionista, Hospital Universitario de Santander
+category Pulmonology
+iconurl NA
+status Experimental
+tier 5
+description Cuantificación lobar por TC con fines académicos. No validado para uso clínico. Superficies cisurales experimentales e informe PDF editable.
+screenshoturls NA
+enabled 1
+slicer_revision 34645
+arch amd64
+os win

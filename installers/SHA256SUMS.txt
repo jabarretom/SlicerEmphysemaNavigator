@@ -1,0 +1,2 @@
+ebf91c0320f144652669ea8d8cfe33dadc8a6220dc05ac589b8b0f920b8e7eaf  34645-linux-amd64-EmphysemaNavigator-0.4.1-2026-12-21.tar.gz
+0561299f76b9fbefd37495aef7e34beafb8e44cc8344cd3e5a284e1400455593  34645-win-amd64-EmphysemaNavigator-0.4.1-2026-12-21.zip
