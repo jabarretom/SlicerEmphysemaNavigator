@@ -1,5 +1,5 @@
 # Emphysema Navigator 0.4.1
-
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25658820.svg)](https://doi.org/10.5281/zenodo.25658820)
 **Extensión de 3D Slicer para investigación y docencia en cuantificación tomográfica del enfisema. No validada para uso clínico. No utilizar para diagnosticar, seleccionar pacientes o lóbulos para tratamiento ni tomar decisiones asistenciales.**
 
 [Instalación](#instalación) · [Limitaciones](#limitaciones) · [Validación](docs/VALIDACION.md) · [Licencia](LICENSE.md) · [Citación](#citación)
@@ -71,6 +71,9 @@ Licencia de uso académico no comercial, aplicable a las contribuciones propias 
 
 ## Citación
 
-Barreto Menéndez, J. A. Emphysema Navigator: software de cuantificación tomográfica lobar del enfisema y revisión experimental de cisuras (versión 0.4.1) [Software]. GitHub. https://github.com/jabarretom/SlicerEmphysemaNavigator
+Barreto Menéndez, J. A. (2026). Emphysema Navigator:
+software de cuantificación tomográfica lobar del enfisema
+y revisión experimental de cisuras (versión 0.4.1)
+[Software]. Zenodo.
 
-El DOI se añadirá tras el depósito en Zenodo.
+https://doi.org/10.5281/zenodo.25658820
