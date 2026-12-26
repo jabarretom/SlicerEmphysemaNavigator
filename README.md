@@ -60,6 +60,13 @@ Las imágenes y las salidas de cada caso permanecen en carpetas locales. Pueden 
 - Las ediciones manuales de la segmentación en Slicer no se incorporan automáticamente a las mediciones de esta versión.
 - El volumen de TC no demuestra hiperinsuflación o atrapamiento aéreo fisiológico. La interpretación del PDF es un borrador generado por reglas, no una recomendación terapéutica.
 - No existe validación clínica de esta versión. La compatibilidad completa en Windows requiere confirmación en instalaciones independientes; se ha reportado un fallo de compatibilidad en la cadena PyTorch/nnU-Net/timm.
+- 
+## Contacto y colaboración científica
+
+Se invita a investigadores y profesionales interesados en el desarrollo
+y la validación científica de Emphysema Navigator.
+
+[Información de contacto y colaboración](CONTACTO.md).
 
 ## Desarrollo y colaboración
 
